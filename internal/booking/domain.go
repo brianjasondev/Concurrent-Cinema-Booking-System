@@ -11,6 +11,7 @@ type Booking struct{
 	SeatID 		string
 	UserID		string
 	Status		string
+	ExpiresAt	time.Time
 }
 
 type BookingStore interface {
